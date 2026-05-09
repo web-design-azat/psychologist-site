@@ -1,0 +1,721 @@
+```html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Профессиональная психологическая помощь онлайн и очно. Современный подход, конфиденциальность, интегративная терапия. Запись на консультацию.">
+    <meta name="keywords" content="психолог, психотерапия, консультация психолога, помощь психолога, психолог онлайн, психолог Москва, тревога, депрессия, отношения, самооценка">
+    <meta name="author" content="Психолог | Имя Фамилия">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Психолог | Имя Фамилия — Современная психотерапия">
+    <meta property="og:description" content="Индивидуальные консультации для взрослых. Работа с тревогой, депрессией, отношениями и самооценкой. Онлайн и очно.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=800&q=80">
+    <meta property="og:url" content="https://психолог-пример.рф">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Психолог | Имя Фамилия">
+    <meta name="twitter:description" content="Современная психотерапия: онлайн и очно. Запись на консультацию.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=800&q=80">
+    
+    <!-- Schema.org для психолога (LocalBusiness + MedicalBusiness) -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "ProfessionalService",
+            "name": "Психолог Имя Фамилия",
+            "description": "Профессиональная психологическая помощь для взрослых. Индивидуальные консультации, работа с тревогой, депрессией, отношениями, самооценкой.",
+            "image": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=800&q=80",
+            "url": "https://психолог-пример.рф",
+            "telephone": "+7-999-123-45-67",
+            "email": "psychologist@example.com",
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "ул. Примерная, д. 10, офис 5",
+                "addressLocality": "Москва",
+                "addressRegion": "Москва",
+                "postalCode": "123456",
+                "addressCountry": "RU"
+            },
+            "openingHoursSpecification": [
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                    "opens": "10:00",
+                    "closes": "20:00"
+                },
+                {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": "Saturday",
+                    "opens": "11:00",
+                    "closes": "16:00"
+                }
+            ],
+            "priceRange": "3000₽ - 5000₽",
+            "sameAs": [
+                "https://t.me/psychologist_example",
+                "https://wa.me/79991234567"
+            ]
+        }
+    </script>
+    
+    <title>Психолог Имя Фамилия — Современная психотерапия онлайн и очно</title>
+    
+    <!-- Шрифты (Google Fonts) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome для иконок -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #faf9f6;
+            color: #2d2b2a;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* HEADER / NAV */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+            border-bottom: 1px solid rgba(0,0,0,0.04);
+            background: rgba(250, 249, 246, 0.92);
+            backdrop-filter: blur(12px);
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            transition: box-shadow 0.3s;
+        }
+
+        .navbar.scrolled {
+            box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2d2b2a;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #2d2b2a;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.2s;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -4px;
+            width: 0;
+            height: 2px;
+            background: #b8a08a;
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .btn-nav {
+            background: #2d2b2a;
+            color: #faf9f6 !important;
+            padding: 10px 24px;
+            border-radius: 40px;
+            font-weight: 600;
+            transition: background 0.2s;
+        }
+
+        .btn-nav:hover {
+            background: #4a4543;
+        }
+
+        .btn-nav::after {
+            display: none !important;
+        }
+
+        /* Hero */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 60px 0 80px;
+            gap: 60px;
+            flex-wrap: wrap;
+        }
+
+        .hero-content {
+            flex: 1 1 400px;
+        }
+
+        .hero-content h1 {
+            font-size: 3.2rem;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero-content p {
+            font-size: 1.1rem;
+            color: #5a5654;
+            margin-bottom: 32px;
+            max-width: 520px;
+        }
+
+        .hero-image {
+            flex: 1 1 380px;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+            transition: transform 0.4s;
+        }
+
+        .hero-image:hover {
+            transform: scale(1.01);
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .btn-primary {
+            display: inline-block;
+            background: #b8a08a;
+            color: #fff;
+            font-weight: 600;
+            padding: 14px 36px;
+            border-radius: 40px;
+            text-decoration: none;
+            transition: background 0.2s, transform 0.2s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-primary:hover {
+            background: #a88d74;
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            display: inline-block;
+            background: transparent;
+            color: #2d2b2a;
+            font-weight: 600;
+            padding: 14px 36px;
+            border-radius: 40px;
+            text-decoration: none;
+            border: 1px solid #d4cfc9;
+            transition: border 0.2s, background 0.2s;
+            margin-left: 12px;
+        }
+
+        .btn-secondary:hover {
+            border-color: #b8a08a;
+            background: #f5f0eb;
+        }
+
+        /* секции */
+        .section-title {
+            font-size: 2.4rem;
+            text-align: center;
+            margin-bottom: 12px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #6b6562;
+            max-width: 600px;
+            margin: 0 auto 48px;
+        }
+
+        .section-padding {
+            padding: 80px 0;
+        }
+
+        .bg-light {
+            background: #f5f2ee;
+        }
+
+        /* Услуги */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 32px;
+        }
+
+        .service-card {
+            background: #fff;
+            padding: 32px 24px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.03);
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 1px solid #ece9e4;
+        }
+
+        .service-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 28px rgba(0,0,0,0.06);
+        }
+
+        .service-icon {
+            font-size: 2.4rem;
+            color: #b8a08a;
+            margin-bottom: 16px;
+        }
+
+        .service-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 12px;
+        }
+
+        .service-card p {
+            color: #5a5654;
+            font-size: 0.95rem;
+        }
+
+        /* Обо мне */
+        .about-wrap {
+            display: flex;
+            gap: 60px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .about-image {
+            flex: 1 1 280px;
+            border-radius: 24px;
+            overflow: hidden;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 24px;
+        }
+
+        .about-text {
+            flex: 2 1 400px;
+        }
+
+        .about-text h2 {
+            font-size: 2.2rem;
+            margin-bottom: 16px;
+        }
+
+        .about-text p {
+            margin-bottom: 16px;
+            color: #4a4543;
+        }
+
+        .credentials {
+            display: flex;
+            gap: 24px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .cred-item {
+            background: #fff;
+            padding: 12px 20px;
+            border-radius: 40px;
+            border: 1px solid #ece9e4;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        /* отзывы */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 32px;
+        }
+
+        .testimonial-card {
+            background: #fff;
+            padding: 28px;
+            border-radius: 20px;
+            border: 1px solid #ece9e4;
+            transition: background 0.2s;
+        }
+
+        .testimonial-card:hover {
+            background: #faf9f6;
+        }
+
+        .testimonial-stars {
+            color: #d4af37;
+            margin-bottom: 12px;
+            font-size: 1.1rem;
+        }
+
+        .testimonial-card p {
+            font-style: italic;
+            color: #3a3735;
+            margin-bottom: 16px;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: #2d2b2a;
+        }
+
+        /* Контакты / СТА */
+        .contact-grid {
+            display: flex;
+            gap: 40px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .contact-info {
+            flex: 1 1 300px;
+            background: #fff;
+            padding: 32px;
+            border-radius: 20px;
+            border: 1px solid #ece9e4;
+        }
+
+        .contact-info i {
+            color: #b8a08a;
+            width: 28px;
+        }
+
+        .contact-info p {
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .contact-form {
+            flex: 2 1 400px;
+            background: #fff;
+            padding: 32px;
+            border-radius: 20px;
+            border: 1px solid #ece9e4;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 14px 18px;
+            border: 1px solid #d4cfc9;
+            border-radius: 12px;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            background: #faf9f6;
+            transition: border 0.2s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #b8a08a;
+        }
+
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        /* Footer */
+        .footer {
+            border-top: 1px solid #ece9e4;
+            padding: 40px 0 24px;
+            text-align: center;
+            color: #6b6562;
+            font-size: 0.9rem;
+        }
+
+        .footer-social {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            margin-bottom: 16px;
+        }
+
+        .footer-social a {
+            color: #2d2b2a;
+            font-size: 1.4rem;
+            transition: color 0.2s, transform 0.2s;
+        }
+
+        .footer-social a:hover {
+            color: #b8a08a;
+            transform: scale(1.1);
+        }
+
+        /* Анимации */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* responsive */
+        @media (max-width: 768px) {
+            .navbar {
+                flex-wrap: wrap;
+                gap: 12px;
+            }
+            .nav-links {
+                gap: 18px;
+                flex-wrap: wrap;
+            }
+            .hero-content h1 {
+                font-size: 2.2rem;
+            }
+            .btn-secondary {
+                margin-left: 0;
+                margin-top: 12px;
+            }
+            .section-title {
+                font-size: 1.8rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 16px;
+            }
+            .hero {
+                padding: 40px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAV -->
+    <nav class="navbar container" id="navbar">
+        <a href="#" class="logo">Имя Фамилия</a>
+        <ul class="nav-links">
+            <li><a href="#services">Услуги</a></li>
+            <li><a href="#about">Обо мне</a></li>
+            <li><a href="#testimonials">Отзывы</a></li>
+            <li><a href="#contact" class="btn-nav">Записаться</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero container fade-in" id="hero">
+        <div class="hero-content">
+            <h1>Пространство для внутреннего равновесия</h1>
+            <p>Интегративная психотерапия для взрослых. Помогаю найти опору, справиться с тревогой, наладить отношения и вернуть вкус к жизни.</p>
+            <div>
+                <a href="#contact" class="btn-primary">Записаться на консультацию</a>
+                <a href="#services" class="btn-secondary">Узнать больше</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=800&q=80" alt="Психолог, уютный кабинет" loading="lazy">
+        </div>
+    </section>
+
+    <!-- УСЛУГИ -->
+    <section class="section-padding bg-light" id="services">
+        <div class="container">
+            <h2 class="section-title fade-in">Направления работы</h2>
+            <p class="section-subtitle fade-in">Индивидуальный подход к каждому запросу. Работаю в интегративном подходе, сочетая методы когнитивно-поведенческой, гештальт- и экзистенциальной терапии.</p>
+            <div class="services-grid">
+                <div class="service-card fade-in">
+                    <div class="service-icon"><i class="fas fa-brain"></i></div>
+                    <h3>Тревога и стресс</h3>
+                    <p>Хроническое напряжение, панические атаки, навязчивые мысли — вернём спокойствие и контроль.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon"><i class="fas fa-heart"></i></div>
+                    <h3>Отношения с собой</h3>
+                    <p>Низкая самооценка, неуверенность, самокритика — помогу выстроить бережное отношение к себе.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon"><i class="fas fa-users"></i></div>
+                    <h3>Отношения с другими</h3>
+                    <p>Конфликты, созависимость, сложности в паре или семье — научимся выстраивать здоровые границы.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon"><i class="fas fa-feather"></i></div>
+                    <h3>Смыслы и кризисы</h3>
+                    <p>Потеря ориентиров, апатия, экзистенциальные вопросы — вместе найдём опору и новый вектор.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ОБО МНЕ -->
+    <section class="section-padding" id="about">
+        <div class="container about-wrap fade-in">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=800&q=80" alt="Психолог, портрет" loading="lazy">
+            </div>
+            <div class="about-text">
+                <h2>Обо мне</h2>
+                <p>Меня зовут <strong>Имя Фамилия</strong>, я практикующий психолог, дипломированный специалист с опытом более 8 лет. Работаю со взрослыми людьми, которые хотят разобраться в себе, избавиться от тревожности, наладить отношения и обрести внутреннюю устойчивость.</p>
+                <p>Мой подход — <strong>интегративная терапия</strong>: я подбираю методы, которые подходят именно вам. КПТ, гештальт, экзистенциальная терапия, телесно-ориентированные практики — всё это инструменты, а не догмы.</p>
+                <p>Регулярно прохожу супервизию и повышаю квалификацию. Соблюдаю этический кодекс и конфиденциальность.</p>
+                <div class="credentials">
+                    <span class="cred-item">Диплом МГУ (психология)</span>
+                    <span class="cred-item">8+ лет практики</span>
+                    <span class="cred-item">Более 1500 часов</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ОТЗЫВЫ -->
+    <section class="section-padding bg-light" id="testimonials">
+        <div class="container">
+            <h2 class="section-title fade-in">Отзывы клиентов</h2>
+            <p class="section-subtitle fade-in">Некоторые отзывы о моей работе (с согласия клиентов, имена изменены).</p>
+            <div class="testimonials-grid">
+                <div class="testimonial-card fade-in">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>«Пришла с сильной тревогой и паническими атаками. После нескольких месяцев работы я снова чувствую себя живой. Огромная благодарность за чуткость и профессионализм».</p>
+                    <div class="testimonial-author">— Анна, 32 года</div>
+                </div>
+                <div class="testimonial-card fade-in">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>«Помог разобраться в сложных отношениях с партнёром. Научился выстраивать границы и слышать свои желания. Рекомендую всем, кто хочет реальных изменений».</p>
+                    <div class="testimonial-author">— Дмитрий, 29 лет</div>
+                </div>
+                <div class="testimonial-card fade-in">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>«Очень бережный и при этом глубокий подход. Смогла проработать старые травмы и наконец-то принять себя. Спасибо за безопасное пространство!»</p>
+                    <div class="testimonial-author">— Елена, 41 год</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- КОНТАКТЫ / ЗАПИСЬ -->
+    <section class="section-padding" id="contact">
+        <div class="container">
+            <h2 class="section-title fade-in">Запись на консультацию</h2>
+            <p class="section-subtitle fade-in">Вы можете оставить заявку онлайн или написать мне в мессенджер. Я отвечу в течение дня.</p>
+            <div class="contact-grid fade-in">
+                <div class="contact-info">
+                    <h3 style="font-family: 'Inter', sans-serif; margin-bottom: 20px;">Контакты</h3>
+                    <p><i class="fas fa-map-pin"></i> Москва, ул. Примерная, д. 10, офис 5</p>
+                    <p><i class="fas fa-phone-alt"></i> +7 (999) 123-45-67</p>
+                    <p><i class="fas fa-envelope"></i> psychologist@example.com</p>
+                    <p><i class="fas fa-clock"></i> Пн–Пт: 10:00 – 20:00<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Сб: 11:00 – 16:00</p>
+                    <p><i class="fas fa-video"></i> Онлайн-консультации (Zoom, Telegram)</p>
+                    <p style="margin-top: 20px; font-weight: 600;">Стоимость: 3 500 ₽ / 50 мин</p>
+                </div>
+                <div class="contact-form">
+                    <h3 style="font-family: 'Inter', sans-serif; margin-bottom: 20px;">Форма записи</h3>
+                    <form action="#" method="post">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Ваше имя" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" name="phone" placeholder="Телефон для связи" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Email (необязательно)">
+                        </div>
+                        <div class="form-group">
+                            <select name="topic" required>
+                                <option value="" disabled selected>Кратко тема запроса</option>
+                                <option value="Тревога/стресс">Тревога / стресс</option>
+                                <option value="Самооценка">Самооценка / уверенность</option>
+                                <option value="Отношения">Отношения</option>
+                                <option value="Кризис">Кризис / смыслы</option>
+                                <option value="Другое">Другое</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Несколько слов о том, с чем хотите прийти (необязательно)"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary" style="width: 100%;">Отправить заявку</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer container">
+        <div class="footer-social">
+            <a href="#" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+        <p>© 2025 Психолог Имя Фамилия. Все права защищены. Конфиденциально.</p>
+        <p style="margin-top: 8px; font-size: 0.8rem;">Информация на сайте не является публичной офертой.</p>
+    </footer>
+
+    <!-- Простая анимация появления при скролле -->
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // Эффект для navbar при скролле
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 40) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
+```
